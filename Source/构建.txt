@@ -1,0 +1,5 @@
+﻿保留 Source 和 LightRec 两个同级目录。LightRec 内已带 NAudio.dll、FFmpeg 及许可文件。
+在 Windows x64 的 PowerShell 中运行
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Source\build.ps1
+脚本使用系统 .NET Framework 4.8 的 x64 C# 编译器和 WPF，生成 LightRec\LightRec.exe 并重新打包 LightRec-x64.zip。
+编译前请退出正在运行的轻录。无需联网。
